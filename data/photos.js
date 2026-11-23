@@ -7,4 +7,25 @@
    placeholder tile instead of a broken image.
    ============================================================ */
 
-window.PHOTOS = [];
+window.PHOTOS = [
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-07-07-1", src: "photos/album-2026-07-07-1.jpg", date: "2026-07-07",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-07-07-make-it-about-jesus" },
+  { id: "album-2026-07-07-2", src: "photos/album-2026-07-07-2.jpg", date: "2026-07-07",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-07-07-make-it-about-jesus" },
+  { id: "album-2026-07-07-3", src: "photos/album-2026-07-07-3.jpg", date: "2026-07-07",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-07-07-make-it-about-jesus" },
+  { id: "album-2026-07-07-4", src: "photos/album-2026-07-07-4.jpg", date: "2026-07-07",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-07-07-make-it-about-jesus" },
+  { id: "album-2026-07-07-5", src: "photos/album-2026-07-07-5.jpg", date: "2026-07-07",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-07-07-make-it-about-jesus" },
+  { id: "album-2026-07-07-6", src: "photos/album-2026-07-07-6.jpg", date: "2026-07-07",
+    caption: "", location: "Provo MTC",
+    letterId: "2026-07-07-make-it-about-jesus" },
+];

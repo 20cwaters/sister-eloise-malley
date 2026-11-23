@@ -10,6 +10,29 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-11-11-13", src: "photos/album-2026-11-11-13.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+  { id: "album-2026-11-11-14", src: "photos/album-2026-11-11-14.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+  { id: "album-2026-11-11-15", src: "photos/album-2026-11-11-15.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+  { id: "album-2026-11-11-16", src: "photos/album-2026-11-11-16.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+  { id: "album-2026-11-11-17", src: "photos/album-2026-11-11-17.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+  { id: "album-2026-11-11-18", src: "photos/album-2026-11-11-18.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+  { id: "album-2026-11-11-19", src: "photos/album-2026-11-11-19.jpg", date: "2026-11-11",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-11-11-the-good-things" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-11-11-1", src: "photos/album-2026-11-11-1.jpg", date: "2026-11-11",
     caption: "", location: "Mormon Battalion Historic Site",
     letterId: "2026-11-11-the-good-things" },

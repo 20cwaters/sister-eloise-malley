@@ -10,6 +10,33 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-10-13-1", src: "photos/album-2026-10-13-1.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-2", src: "photos/album-2026-10-13-2.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-3", src: "photos/album-2026-10-13-3.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-4", src: "photos/album-2026-10-13-4.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-5", src: "photos/album-2026-10-13-5.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-6", src: "photos/album-2026-10-13-6.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-7", src: "photos/album-2026-10-13-7.jpg", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-10-13-video-1", video: "ddd76081f969ec39079aadc6f252e2ed", src: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ddd76081f969ec39079aadc6f252e2ed/thumbnails/thumbnail.jpg?time=1s&height=720",
+    embed: "https://customer-n5ytimoizyk50lvp.cloudflarestream.com/ddd76081f969ec39079aadc6f252e2ed/iframe", date: "2026-10-13",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-09-1", src: "photos/album-2026-10-09-1.jpg", date: "2026-10-09",
     caption: "", location: "Mormon Battalion Historic Site",
     letterId: "" },

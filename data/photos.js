@@ -10,6 +10,29 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-07-20-1", src: "photos/album-2026-07-20-1.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+  { id: "album-2026-07-20-2", src: "photos/album-2026-07-20-2.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+  { id: "album-2026-07-20-3", src: "photos/album-2026-07-20-3.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+  { id: "album-2026-07-20-4", src: "photos/album-2026-07-20-4.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+  { id: "album-2026-07-20-5", src: "photos/album-2026-07-20-5.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+  { id: "album-2026-07-20-6", src: "photos/album-2026-07-20-6.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+  { id: "album-2026-07-20-7", src: "photos/album-2026-07-20-7.jpg", date: "2026-07-20",
+    caption: "", location: "Provo MTC",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-07-13-10", src: "photos/album-2026-07-13-10.jpg", date: "2026-07-13",
     caption: "", location: "Provo MTC",
     letterId: "" },

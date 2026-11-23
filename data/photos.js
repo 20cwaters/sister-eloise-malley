@@ -10,6 +10,20 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-11-12-1", src: "photos/album-2026-11-12-1.jpg", date: "2026-11-12",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-11-12-2", src: "photos/album-2026-11-12-2.jpg", date: "2026-11-12",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-11-12-3", src: "photos/album-2026-11-12-3.jpg", date: "2026-11-12",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-11-12-4", src: "photos/album-2026-11-12-4.jpg", date: "2026-11-12",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-11-11-13", src: "photos/album-2026-11-11-13.jpg", date: "2026-11-11",
     caption: "", location: "Mormon Battalion Historic Site",
     letterId: "2026-11-11-the-good-things" },

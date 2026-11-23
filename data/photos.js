@@ -10,6 +10,32 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-09-02-1", src: "photos/album-2026-09-02-1.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-2", src: "photos/album-2026-09-02-2.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-3", src: "photos/album-2026-09-02-3.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-4", src: "photos/album-2026-09-02-4.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-5", src: "photos/album-2026-09-02-5.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-6", src: "photos/album-2026-09-02-6.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-7", src: "photos/album-2026-09-02-7.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+  { id: "album-2026-09-02-8", src: "photos/album-2026-09-02-8.jpg", date: "2026-09-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-08-25-1", src: "photos/album-2026-08-25-1.jpg", date: "2026-08-25",
     caption: "", location: "Mormon Battalion Historic Site",
     letterId: "" },

@@ -10,6 +10,20 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-08-24-1", src: "photos/album-2026-08-24-1.jpg", date: "2026-08-24",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-08-24-grain-and-bread" },
+  { id: "album-2026-08-24-2", src: "photos/album-2026-08-24-2.jpg", date: "2026-08-24",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-08-24-grain-and-bread" },
+  { id: "album-2026-08-24-3", src: "photos/album-2026-08-24-3.jpg", date: "2026-08-24",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-08-24-grain-and-bread" },
+  { id: "album-2026-08-24-4", src: "photos/album-2026-08-24-4.jpg", date: "2026-08-24",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "2026-08-24-grain-and-bread" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-08-11-1", src: "photos/album-2026-08-11-1.jpg", date: "2026-08-11",
     caption: "", location: "Mormon Battalion Historic Site",
     letterId: "" },

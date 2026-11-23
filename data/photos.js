@@ -10,6 +10,11 @@
 window.PHOTOS = [
 
   // ---- From his Google Photos album (found 2026-11-23) ----
+  { id: "album-2026-11-02-1", src: "photos/album-2026-11-02-1.jpg", date: "2026-11-02",
+    caption: "", location: "Mormon Battalion Historic Site",
+    letterId: "" },
+
+  // ---- From his Google Photos album (found 2026-11-23) ----
   { id: "album-2026-10-26-1", src: "photos/album-2026-10-26-1.jpg", date: "2026-10-26",
     caption: "", location: "Mormon Battalion Historic Site",
     letterId: "" },

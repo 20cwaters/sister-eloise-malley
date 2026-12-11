@@ -173,7 +173,7 @@
             '</div>' +
           '</div>' +
           '<div class="footer-bottom">' +
-            '<span>Made by ' + esc("Casey Waters") + ' &middot; <a href="' + esc(inquiryHref()) + '">Want one for your missionary?</a></span>' +
+            '<span>Made by ' + esc("Casey Waters") + ' &middot; <a href="https://missionsites.pages.dev/" target="_blank" rel="noopener">Want one for your missionary?</a></span>' +
             '<span>Last updated ' + fmtDate(LETTERS.length ? LETTERS[0].date : M.dates.mtcStart, "short") + '</span>' +
           '</div>' +
         '</div>';

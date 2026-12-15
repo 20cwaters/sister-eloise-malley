@@ -5,6 +5,46 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-14-t-minus-2-weeks",
+    title: "T-MINUS 2 WEEKS😬🦷🔜",
+    date: "2026-12-14",
+    location: "Mormon Battalion Historic Site",
+    week: 24,
+    albumUrl: "https://photos.app.goo.gl/UwjqVNY3tZJqQmem7",
+    body: [
+      { type: "p", text: "Merry merry Christmas everybody!! I hope everybody has been feeling some holiday cheer and enjoying the snow! Watch a Hallmark movie for me✊️" },
+      { type: "p", text: "🔜Countdown for the outbound is on! 2 1/2 weeks until I'm in San Fransisco/Oakland. Kinda crazy everything will change, but I'm excited to try something different." },
+      { type: "p", text: "👯‍♀️I am loving my trainee! Sister Henderson is the absolute best. I couldn't have asked for a better sister to spend my last transfer with. She works so hard, and got her solo a week ago!" },
+      { type: "p", text: "I've been especially grateful for her this past couple of days after I got my wisdom teeth out..." },
+      { type: "p", text: "🦷Wisdom teeth? You might be confused. Aren't you supposed to get those out before your mission? Great question. Let me take you back a year ago, when the dentist in Provo told me my wisdom teeth wouldn't come in for yeaaarrrs and it'll be way easier to get them out when they are closer to the surface." },
+      { type: "p", text: "Well, spoiler alert, she was wrong." },
+      { type: "p", text: "My wisdom teeth poked through in the first week at the MTC, and it wasn't until 2 weeks ago that they were a problem. I started to have pain in the bottom right one, went in to get just the one out, but there were problems with another one so I just got all four of my wisdom teeth out!!" },
+      { type: "p", text: "Definitely not ideal situation, but I have been blessed with the most amazing sisters at the battalion." },
+      { type: "p", text: "That night, sisters brought me mashed potatoes, yogurt, ice cream, all the mushy foods. I even got some banana pudding!" },
+      { type: "p", text: "Their Christlike examples are one of the reasons I am so grateful to serve here, and it leads me into some things I've been thinking about lately." },
+      { type: "p", text: "🌟" },
+      { type: "p", text: "Recently the idea that the Mormon Battalion is not a \"real\" mission has been brought up to me a lot." },
+      { type: "p", text: "By this I mean people asking me if this is a service mission, if I do any \"real\" missionary work, or when do I start my \"real\" mission." },
+      { type: "p", text: "While serving at a historic site is not a normal mission, it is not any less important than a proselyting mission." },
+      { type: "p", text: "President Nelson said: \"anytime you do anything, that helps anybody, on either side of the veil, you are helping to gather Israel. It is as simple as that.\"" },
+      { type: "p", text: "At the Mormon Battalion, within a 40 minute tour, I have seen people learn about a loving Heavenly Father, living prophets who recieve real revelation from God, and beautiful examples of living faith." },
+      { type: "p", text: "I have seen Book of Mormon's handed out in numerous languages; English, French, Spanish, Chinese, Korean, Amhric, and countless others." },
+      { type: "p", text: "Missionary work is not about the numbers-the baptisms, the doors knocked, the people met- it is about lives brought closer to Jesus Christ. The way I've seen those lives changed is by examples. The kindest shown by the sisters here has not only made an impact on me, but to those in the tours." },
+      { type: "p", text: "I've learned here that we cannot simply preach about Jesus Christ, we have to act like him. Those examples are the things that will bring people closer to Christ." },
+      { type: "p", text: "I am grateful to be one of those 1% of missionaries called to historic sites. I love this place because: \"how beautiful [is it] to the eyes of them who there came to the knowledge of their Redeemer\" (Mosiah 18:30)." },
+      { type: "p", text: "Love you all! Let me know you're doing! I may not respond for a while, but I read it🫡🫡" },
+      { type: "p", text: "♡ Sister Malley" }
+    ],
+    spiritualThought: {
+      title: "We have to act like Him",
+      intro: "Recently the idea that the Mormon Battalion is not a \"real\" mission has been brought up to me a lot.",
+      scriptureRef: "",
+      scripture: "Missionary work is not about the numbers-the baptisms, the doors knocked, the people met- it is about lives brought closer to Jesus Christ. The way I've seen those lives changed is by examples. The kindest shown by the sisters here has not only made an impact on me, but to those in the tours.\n\nI've learned here that we cannot simply preach about Jesus Christ, we have to act like him. Those examples are the things that will bring people closer to Christ."
+    },
+    tagalog: [],
+    photos: []
+  },
+  {
     id: "2026-11-11-the-good-things",
     title: "The good things",
     date: "2026-11-11",

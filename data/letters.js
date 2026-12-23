@@ -5,6 +5,17 @@
 
 window.LETTERS = [
   {
+    id: "2026-12-23-from-the-family-reyna",
+    kind: "family",
+    title: "From her mission president as she gets ready to leave the battalion",
+    date: "2026-12-23",
+    location: "",
+    body: [
+      { type: "family", name: "Reyna", relationship: "Mom", text: "It's from her mission president as she gets ready to leave the battalion!\n\nDear Brother & Sister Malley,\n\nIn a few days we will be sending your daughter, Sister Malley to her out-bound California Oakland/San Francisco Mission. We are grateful for Sister Malley. She is an outstanding missionary. She has served faithfully and effectively for six months at the Mormon Battalion Historic Site in San Diego. And, although not engaged in traditional proselyting, she has made a positive impact on the world. She has greeted and given a tour experience to thousands of visitors, with approximately 40% of them not of our faith. Her statistics of how many tour experiences she gave and from how many different states and countries people came to visit are impressive. We hope she has shared with you not only her statistics but more importantly the many tender mercies of seeing the Lord's hand in what transpires on a daily basis at the Mormon Battalion Historic Site.\n\nIn sharing the inspiring story of the Mormon Battalion’s faith, service, and sacrifice, Sisters serving at the Mormon Battalion Historic Site gain a deeper understanding of the Restored Gospel of Jesus Christ and early Church history. They also continued to increase their ability to:\n\n- Deepen their understanding of the Restored Gospel of Jesus Christ through study\n- Recognize and heed promptings\n- Face challenges with faith and fortitude\n- Cordially greet guests\n- Naturally weave gospel principles and testimony into conversations\n- Respect and learn from a variety of cultures and religious backgrounds\n- Maintain healthy and enriching conversations\n- Interact with individuals and families of all interest types\n- Work with distractions and unexpected interruptions\n- Speak to strangers\n- Help people feel they are important\n\nBecause we know she will be using Preach My Gospel material in her outbound mission we have tried to include it as an important part of our training. And before the end of her time at the Mormon Battalion History Site, Sister Malley participated in a proselyting exchange with the California San Diego Mission.\n\nIt has been a delight to serve with Sister Malley. She has faithfully fulfilled her responsibilities as a senior companion, trainer, and our music coordinator.)She is loved and respected by all the sisters and senior couples. She is focused, consecrated, respectful, and an overall joy to have around. Although we will miss her at the Mormon Battalion, we know she will continue to bless others in the California Oakland/San Francisco Mission with her talents, spirit, and positive influence.\n\nAll our best,\nPresident Daniel R. and Sister Veronica F. de Almeida\nMormon Battalion Historic Site" }
+    ],
+    photos: []
+  },
+  {
     id: "2026-12-14-t-minus-2-weeks",
     title: "T-MINUS 2 WEEKS😬🦷🔜",
     date: "2026-12-14",
